@@ -1,9 +1,0 @@
-<resources>
-    <style name="Theme.DocumentShadowRemoval" parent="Theme.Material3.DayNight.NoActionBar">
-        <item name="colorPrimary">@color/shadow_primary</item>
-        <item name="colorOnPrimary">@color/shadow_on_primary</item>
-        <item name="colorSecondary">@color/shadow_secondary</item>
-        <item name="android:statusBarColor">?attr/colorSurface</item>
-        <item name="android:navigationBarColor">@color/shadow_background</item>
-    </style>
-</resources>

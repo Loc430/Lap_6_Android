@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <color name="shadow_primary">#1E6F5C</color>
-    <color name="shadow_on_primary">#FFFFFF</color>
-    <color name="shadow_secondary">#5C6770</color>
-    <color name="shadow_background">#F7F4EE</color>
-</resources>

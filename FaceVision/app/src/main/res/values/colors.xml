@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="face_primary">#0E7490</color>
+    <color name="face_on_primary">#FFFFFF</color>
+    <color name="face_secondary">#6D6AFF</color>
+    <color name="face_background">#F4F9FA</color>
+    <color name="face_card">#FFFFFF</color>
+    <color name="face_preview_background">#E7F6F7</color>
+    <color name="face_soft_accent">#D9F99D</color>
+    <color name="face_text_strong">#102A2E</color>
+</resources>
